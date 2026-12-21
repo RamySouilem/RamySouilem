@@ -17,21 +17,24 @@ My main stack is *React, TypeScript, C#, ASP.NET Core, PostgreSQL, Docker and Gi
 
 ---
 
-### 💼 What I Build at Work
+### 💼 What I Do at Work
 
-- An ad-management app for retail media, used for 100% of internal Walmart and Sam's Club workflows and part of the sales process for new clients
-- A budget planner for every ad client and retailer (spend tracking, forecasting, pacing, campaign assignment) that replaced scattered Excel sheets
-- A read-only MCP server that lets Claude answer questions about budgets and ROAS, secured with Microsoft Entra ID, per-user authorization and audit logging
-- Vitest and Playwright test suites, and Quartz jobs that sync Snowflake data into the apps
+- Built an in-house React ad-management app for retail media, used for 100% of internal Walmart and Sam's Club workflows and part of the sales process for new clients
+- Built the budget planner for every ad client and retailer (spend tracking, forecasting, pacing, campaign assignment, budget flights) that replaced scattered Excel sheets
+- Built a read-only MCP server that lets an AI assistant answer questions about budgets and ROAS, secured with Microsoft Entra ID, per-user authorization via Microsoft Graph, and audit logging
+- Built an Azure Service Bus notification system that flags missing or wrong data in the pipeline and budgets that don't match spend
+- Maintain the data flow: scheduled Quartz jobs that sync Snowflake into the apps, dbt models that clean raw data, and the "harvester" services that collect it
+- Introduced Vitest and Playwright test suites that cut regression bugs
+- Review code in a team-wide rotation, help onboard new engineers, and run technical and behavioral interviews for intern and entry-level hires
 
 ---
 
 ### 🚀 Featured Projects
 
-**[InkType](https://inktype.app)** · live at [inktype.app](https://inktype.app), code available on request
+**[InkType](https://inktype.app)** · live at [inktype.app](https://inktype.app) · 🔒 *Code available on request*  
 Turn any book (PDF, EPUB, TXT) into typing practice. React 19 + TypeScript frontend, ASP.NET Core (.NET 10) API on PostgreSQL, JWT and Google sign-in, sync across devices, English and French interface. Every PR runs lint, typecheck, Vitest, Playwright and .NET integration tests; releases go out through a `main` → `prod` flow with automated release notes.
 
-**[homelab](https://github.com/RamySouilem/homelab)**
+**[homelab](https://github.com/RamySouilem/homelab)**  
 Ansible code that rebuilds my Debian home server from a fresh install: DNS and DHCP for the whole house (AdGuard Home), key-only SSH, fail2ban, a default-deny firewall, Docker apps and Home Assistant, secrets in ansible-vault, every role checked idempotent, and ansible-lint in CI.
 
 ---
