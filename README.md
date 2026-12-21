@@ -1,54 +1,44 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="300"/>
-
-  <div id="badges">
-    <a href="https://www.linkedin.com/in/souilem-ramy-b35a1a226/">
-      <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
-  </div>
-
-  <h1>
-    Hey, I'm Ramy
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"/>
-  </h1>
+<div align="center">
+  <h1>Hey, I'm Ramy <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"/></h1>
+  <p><b>Full-stack developer</b> · React · TypeScript · ASP.NET Core · PostgreSQL</p>
+  <a href="https://www.linkedin.com/in/souilem-ramy-b35a1a226/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://inktype.app"><img src="https://img.shields.io/badge/inktype.app-1f1a17?style=for-the-badge" alt="inktype.app"/></a>
 </div>
 
 ---
 
 ### 👨‍💻 About Me
 
-I'm a full-stack software engineer based in Sousse, Tunisia 🇹🇳, working remotely as an Application Developer at **Harvest Group** since 2023.
+I'm a full-stack developer working remotely as a **Software Engineer II at Harvest Group** since 2023. I started out in UX/UI design, then moved deeper into code, so I care about the people using what I build as much as the code behind it.
 
-I started out in UX/UI design, then moved deeper into code. That background still shapes how I work: I care about clean interfaces, small details, and building things that actually make sense for the people using them.
+My main stack is *React, TypeScript, C#, ASP.NET Core, PostgreSQL, Docker and GitHub Actions*. I like turning unclear requirements into practical, working software, and owning the whole path from the first commit to a container running in production.
 
-Right now, my main stack is *React, TypeScript, C#, ASP.NET Core, PostgreSQL, Docker, and GitHub Actions*. I work across the frontend and backend, from UI work and API integration to database logic, debugging, testing, and CI/CD pipelines.
-
-What I enjoy most is solving real client problems. Sometimes that means building a feature from scratch, sometimes it means fixing a painful bug, improving a workflow, cleaning up a messy implementation, or learning whatever technology is needed to get the job done properly.
-
-- 🧩 I like turning unclear requirements into practical, working software.
-- 🛠️ I’m comfortable jumping into unfamiliar codebases, debugging issues, and figuring things out.
-- 🎨 My UX/UI background helps me think about usability before writing code.
-- 🚀 I like owning the whole path: from the first commit to a container running in production.
+🌍 Based in Sousse, Tunisia, and **open to full-stack roles in Germany and across Europe** (relocation, hybrid or remote).
 
 ---
 
-### 🧪 Currently Tinkering With
+### 💼 What I Build at Work
 
-I turned an old ASUS laptop into a **Debian home server** 🐧, and it's become my playground for learning things the hands-on way:
+- An ad-management app for retail media, used for 100% of internal Walmart and Sam's Club workflows and part of the sales process for new clients
+- A budget planner for every ad client and retailer (spend tracking, forecasting, pacing, campaign assignment) that replaced scattered Excel sheets
+- A read-only MCP server that lets Claude answer questions about budgets and ROAS, secured with Microsoft Entra ID, per-user authorization and audit logging
+- Vitest and Playwright test suites, and Quartz jobs that sync Snowflake data into the apps
 
-- 🐳 Self-hosting services with Docker
-- ⚙️ Leveling up on DevOps: Linux admin, automation, and deployments
-- 🤖 Experimenting with AI tooling and running things locally
+---
 
-It's not the most powerful machine (a RAM upgrade is on hold until prices calm down 😅), but that's half the fun.
+### 🚀 Featured Projects
+
+**[InkType](https://inktype.app)** · live at [inktype.app](https://inktype.app), code available on request
+Turn any book (PDF, EPUB, TXT) into typing practice. React 19 + TypeScript frontend, ASP.NET Core (.NET 10) API on PostgreSQL, JWT and Google sign-in, sync across devices, English and French interface. Every PR runs lint, typecheck, Vitest, Playwright and .NET integration tests; releases go out through a `main` → `prod` flow with automated release notes.
+
+**[homelab](https://github.com/RamySouilem/homelab)**
+Ansible code that rebuilds my Debian home server from a fresh install: DNS and DHCP for the whole house (AdGuard Home), key-only SSH, fail2ban, a default-deny firewall, Docker apps and Home Assistant, secrets in ansible-vault, every role checked idempotent, and ansible-lint in CI.
 
 ---
 
 ### 🌍 Languages I Speak
 
-Arabic (native) · English (fluent) · French (working knowledge)
-
-📫 Reach me here:  [![LinkedIn Badge](https://img.shields.io/badge/-RamySouilem-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/souilem-ramy-b35a1a226/)
+Arabic (native) · English (fluent) · French (working knowledge) · German (learning)
 
 ---
 
