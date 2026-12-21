@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hey, I'm Ramy <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"/></h1>
   <p><b>Full-stack developer</b> · React · TypeScript · ASP.NET Core · PostgreSQL</p>
-  <a href="https://www.linkedin.com/in/souilem-ramy-b35a1a226/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/ramysouilem/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://inktype.app"><img src="https://img.shields.io/badge/inktype.app-1f1a17?style=for-the-badge" alt="inktype.app"/></a>
 </div>
 
