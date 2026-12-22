@@ -34,6 +34,9 @@ My main stack is *React, TypeScript, C#, ASP.NET Core, PostgreSQL, Docker and Gi
 **[InkType](https://inktype.app)** · live at [inktype.app](https://inktype.app) · 🔒 *Code available on request*  
 Turn any book (PDF, EPUB, TXT) into typing practice. React 19 + TypeScript frontend, ASP.NET Core (.NET 10) API on PostgreSQL, JWT and Google sign-in, sync across devices, English and French interface. Every PR runs lint, typecheck, Vitest, Playwright and .NET integration tests; releases go out through a `main` → `prod` flow with automated release notes.
 
+**[Visa Planner](https://github.com/RamySouilem/visa-planner)**  
+A Chrome extension that checks a LinkedIn or StepStone job ad against German work-visa rules (EU Blue Card, skilled worker, IT specialist routes) and shows the monthly take-home pay after tax and the local rent, with every number linked to its official source. React + TypeScript extension (Manifest V3), a NestJS + Prisma API on PostgreSQL with a tested rules engine that reads dated, sourced thresholds from the database, and a Python worker that watches the official pages daily and flags changes for review. Runs locally with Docker Compose; CI runs lint, typecheck, unit, e2e and Python tests on every PR, and releases ship the extension zip.
+
 **[homelab](https://github.com/RamySouilem/homelab)**  
 Ansible code that rebuilds my Debian home server from a fresh install: DNS and DHCP for the whole house (AdGuard Home), key-only SSH, fail2ban, a default-deny firewall, Docker apps and Home Assistant, secrets in ansible-vault, every role checked idempotent, and ansible-lint in CI.
 
