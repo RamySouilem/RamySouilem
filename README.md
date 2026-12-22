@@ -13,7 +13,7 @@ I'm a full-stack developer working remotely as a **Software Engineer II at Harve
 
 My main stack is *React, TypeScript, C#, ASP.NET Core, PostgreSQL, Docker and GitHub Actions*. I like turning unclear requirements into practical, working software, and owning the whole path from the first commit to a container running in production.
 
-🌍 Based in Sousse, Tunisia, and **open to full-stack roles in Germany and across Europe** (relocation, hybrid or remote).
+🌍 Based in Sousse, Tunisia, and **open to full-stack roles across Europe** (relocation, hybrid or remote).
 
 ---
 
