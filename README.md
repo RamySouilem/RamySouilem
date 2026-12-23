@@ -19,7 +19,7 @@ My main stack is *React, TypeScript, C#, ASP.NET Core, PostgreSQL, Docker and Gi
 
 ### 💼 What I Do at Work
 
-- Built an in-house React ad-management app for retail media, used for 100% of internal Walmart and Sam's Club workflows and part of the sales process for new clients
+- Built an in-house React ad-management app for retail media, adopted by all of the company's ad managers for Walmart and Sam's Club workflows, and part of the sales process for new clients
 - Built the budget planner for every ad client and retailer (spend tracking, forecasting, pacing, campaign assignment, budget flights) that replaced scattered Excel sheets
 - Built a read-only MCP server that lets an AI assistant answer questions about budgets and ROAS, secured with Microsoft Entra ID, per-user authorization via Microsoft Graph, and audit logging
 - Built an Azure Service Bus notification system that flags missing or wrong data in the pipeline and budgets that don't match spend
