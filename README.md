@@ -40,8 +40,8 @@ A Chrome extension that checks a LinkedIn or StepStone job ad against German wor
 **[homelab](https://github.com/RamySouilem/homelab)**  
 Ansible code that rebuilds my Debian home server from a fresh install: DNS and DHCP for the whole house (AdGuard Home), key-only SSH, fail2ban, a default-deny firewall, Docker apps and Home Assistant, secrets in ansible-vault, every role checked idempotent, and ansible-lint in CI.
 
-**[career-ops job dashboard](https://github.com/RamySouilem/career-ops-dashboard)**  
-A local web dashboard I added to my fork of the open-source [career-ops](https://github.com/career-ops-hq/career-ops) job search agent, to run my own search from the browser. It shows what needs attention today, opens each job's evaluation, tailored CV and cover letter, and lets me change statuses, archive applications that went quiet, switch job boards on or off, and see email replies. Plain Node.js and vanilla JavaScript with no extra dependencies, writing only through career-ops' own locked and logged scripts, with a demo mode on sample data, light and dark themes, and a phone layout.
+**[Shortlist](https://github.com/RamySouilem/career-ops-dashboard)**  
+A browser dashboard for the open-source [career-ops](https://github.com/career-ops-hq/career-ops) job search agent, so the whole search runs from one page with no terminal. A world map of your jobs by country: click a country to see only the jobs there, or pick one to search for new jobs in it. Each job opens with its rating, evaluation, tailored CV and cover letter; statuses change in two clicks with undo, email replies land on the job they belong to, and top-rated jobs get a LinkedIn referral search. Ships with one-click installers for Windows and macOS, a demo mode on sample data, light and dark themes, and a phone layout.
 
 ---
 
